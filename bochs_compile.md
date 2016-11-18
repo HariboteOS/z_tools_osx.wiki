@@ -5,6 +5,9 @@
 
 ### 手順
 
+#### 0. 依存パッケージをインストール
+ - `brew install sdl`
+
 #### 1. ソースをダウンロード・展開
  - https://sourceforge.net/projects/bochs/files/bochs/
 
