@@ -8,7 +8,6 @@
             --enable-usb \
             --enable-usb-ohci \
             --enable-e1000 \
-            --enable-debugger \
             --enable-disasm \
             --disable-debugger-gui \
             --with-sdl \
