@@ -1,7 +1,7 @@
 ## Mac OSXでbochsをコンパイルする方法
 ### 検証環境
 - Mac OSX 10.11.6
-- bochs 2.6
+- bochs 2.6.8
 
 ### 手順
 
@@ -10,7 +10,7 @@
 
 #### 1. ソースをダウンロード・展開
  - https://sourceforge.net/projects/bochs/files/bochs/
-
+ - `bochs-2.6.8.tar.gz`をダウンロード
 #### 2. 展開後のディレクトリに`cd`
 
 #### 3. configureを実行
